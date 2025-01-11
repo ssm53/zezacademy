@@ -15,7 +15,7 @@ const Footer = () => {
               alt="ZEZ Solutions Logo"
               className="w-10 h-10 object-contain"
             />
-            <span className="text-lg font-bold">ZEZ SOLUTIONS</span>
+            <span className="text-lg font-bold">ZEZ AI</span>
           </div>
           {/* Copyright */}
           <p className="text-gray-400 text-sm mt-2">

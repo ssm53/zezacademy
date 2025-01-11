@@ -44,9 +44,11 @@ const Hero = () => {
         Automate Your Business
       </span>
       <h1 className="text-3xl md:text-6xl font-bold mt-4 leading-snug">
-        We build completely automated AI sales systems for B2B founders that
-        guarantee qualified hot leads
+        We build automated AI sales systems for B2B founders
       </h1>
+      <h4 className="text-xl md:text-3xl font-bold mt-4 leading-snug">
+        Get qualified leads automatically without any effort
+      </h4>
       <p className="mt-4 text-base md:text-lg text-gray-400 max-w-md md:max-w-2xl">
         100% <span className="italic">satisfaction guarantee</span>, or we work
         for free until you are satisfied

@@ -146,7 +146,7 @@ const Navbar = () => {
           alt="ZEZ Solutions Logo"
           className="w-10 h-10 object-contain"
         />
-        <span className="text-lg font-bold">ZEZ SOLUTIONS</span>
+        <span className="text-lg font-bold">ZEZ AI</span>
       </div>
 
       {/* Hamburger Menu */}

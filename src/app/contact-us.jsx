@@ -28,10 +28,10 @@ const ContactUs = () => {
           <div className="flex flex-col items-center">
             <h3 className="text-xl font-semibold">Email</h3>
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:shaun@zez-ai.com"
               className="text-teal-400 hover:underline"
             >
-              shaun@zezsolutions.com
+              shaun@zez-ai.com
             </a>
           </div>
 
@@ -39,7 +39,7 @@ const ContactUs = () => {
           <div className="flex flex-col items-center">
             <h3 className="text-xl font-semibold">WhatsApp</h3>
             <a
-              href="https://wa.me/1234567890"
+              href="https://wa.me/60123397028"
               className="text-teal-400 hover:underline"
               target="_blank"
               rel="noopener noreferrer"
