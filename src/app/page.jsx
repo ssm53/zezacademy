@@ -11,6 +11,7 @@ import Testimonials from "./testimonials";
 import ContactUs from "./contact-us";
 import Footer from "./footer";
 import Pricing from "./pricing";
+import FAQ from "./faq";
 
 export default function Home() {
   return (
@@ -21,8 +22,10 @@ export default function Home() {
       <Testimonials />
       <Pricing />
       <OtherServices />
-      <ContactUs />
+      {/* <ContactUs /> */}
+      <FAQ />
       <IntroCall />
+
       <Footer />
 
       {/* Add more components here */}
