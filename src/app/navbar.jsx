@@ -634,7 +634,7 @@ const Navbar = () => {
       {/* Announcement */}
       <div className="flex items-center">
         <p className="text-teal-400 font-semibold text-xs md:text-sm text-center">
-          ONLY 3 SPOTS LEFT FOR JAN
+          ONLY 3 SPOTS LEFT
         </p>
       </div>
 
