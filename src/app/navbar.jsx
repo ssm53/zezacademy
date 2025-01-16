@@ -573,19 +573,61 @@
 
 // export default Navbar;
 
+// // new navbar 8 - almost ok
+// "use client";
+
+// const Navbar = () => {
+//   return (
+//     <nav className="bg-black text-white w-full flex justify-between items-center px-4 py-3 font-sans sticky top-0 z-50">
+//       {/* Logo and Branding */}
+//       <div className="flex items-center space-x-2">
+//         <img
+//           src="/images/aaa-logo.jpg"
+//           alt="ZEZ Solutions Logo"
+//           className="w-8 h-8 object-contain"
+//         />
+//         <span className="text-lg font-bold whitespace-nowrap">ZEZ AI</span>
+//       </div>
+
+//       {/* Announcement */}
+//       <div className="flex items-center">
+//         <p className="text-teal-400 font-semibold text-xs md:text-sm text-center">
+//           ONLY 3 SPOTS LEFT FOR JAN
+//         </p>
+//       </div>
+
+//       {/* Chat Button */}
+//       <div className="flex items-center">
+//         <button
+//           className="bg-gradient-to-r from-teal-400 to-blue-600 py-1.5 px-3 md:py-2 md:px-5 rounded text-white text-xs md:text-sm font-medium"
+//           onClick={() => window.open("https://wa.me/60123397028", "_blank")}
+//         >
+//           Chat On Whatsapp →
+//         </button>
+//       </div>
+//     </nav>
+//   );
+// };
+
+// export default Navbar;
+
+// new navbar 9 - make it smaller for iphone
+
 "use client";
 
 const Navbar = () => {
   return (
-    <nav className="bg-black text-white w-full flex justify-between items-center px-4 py-3 font-sans sticky top-0 z-50">
+    <nav className="bg-black text-white w-full flex justify-between items-center px-3 py-2 md:px-4 md:py-3 font-sans sticky top-0 z-50">
       {/* Logo and Branding */}
       <div className="flex items-center space-x-2">
         <img
           src="/images/aaa-logo.jpg"
           alt="ZEZ Solutions Logo"
-          className="w-8 h-8 object-contain"
+          className="w-6 h-6 md:w-8 md:h-8 object-contain" // Smaller logo for mobile
         />
-        <span className="text-lg font-bold whitespace-nowrap">ZEZ AI</span>
+        <span className="text-sm md:text-lg font-bold whitespace-nowrap">
+          ZEZ AI
+        </span>
       </div>
 
       {/* Announcement */}
@@ -598,10 +640,10 @@ const Navbar = () => {
       {/* Chat Button */}
       <div className="flex items-center">
         <button
-          className="bg-gradient-to-r from-teal-400 to-blue-600 py-1.5 px-3 md:py-2 md:px-5 rounded text-white text-xs md:text-sm font-medium"
+          className="bg-gradient-to-r from-teal-400 to-blue-600 py-1 px-2 md:py-1.5 md:px-4 rounded text-white text-xs md:text-sm font-medium"
           onClick={() => window.open("https://wa.me/60123397028", "_blank")}
         >
-          Chat On Whatsapp →
+          Chat →
         </button>
       </div>
     </nav>
