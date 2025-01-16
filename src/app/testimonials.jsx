@@ -6,21 +6,28 @@ const testimonials = [
     position: "Founder",
     company: "Wonder Spark Media",
     review:
-      "Shaun knows his stuff. Got me actual leads that fit my riteria and I was able to close last month... best part, I did not have to do anything.",
+      "Shaun knows his stuff. Got me actual leads that fit my criteria and I was able to close last month... best part, I did not have to do anything.",
   },
-  {
-    name: "Yanzer Lee",
-    position: "CEO & Founder",
-    company: "Fireworks Solutions",
-    review:
-      "Shaun helped me with my sales and project management. Would highly recommend Shaun to other tech agencies to get more leads and manage projects better",
-  },
+  // {
+  //   name: "Yanzer Lee",
+  //   position: "CEO & Founder",
+  //   company: "Fireworks Solutions",
+  //   review:
+  //     "Shaun helped me with my sales and project management. Would highly recommend Shaun to other tech agencies to get more leads and manage projects better",
+  // },
   {
     name: "Dr Je",
     position: "Founder",
     company: "Klinik Menggatal",
     review:
       "5 stars to Shaun for assisting Klinik Menggatal in automating our sales and marketing eforts. Shaun has provided us with heaps of information on how to market our clinic. Our clinic position has now went up to second rank with more google reviews and patients coming are starting to increase. We are immensely delighted with Shaun's help and would highly recommend other clinics to use his service. He is also friendly and easy to talk to which made us feel at ease during discussions. 💯🔥👍🏻⭐️",
+  },
+  {
+    name: "Dr Uma",
+    position: "Founder",
+    company: "Poliklinik Utama PD",
+    review:
+      "Hi Shaun, firstly thank you for doing this for us. You have given us a very comprehensive platform to boost our business. The automated review system and website has improved our patient load, and has helped patients to choose our clinic. You were very patient in explaining to us about all the tech stuffs in a very understandable manner. We came to you with our problems and you came up with this simple solution in no time. You attended to our requests and questions very accurately. So, yes I would definitely recommend others to try out your service for their practice 💪🏽💪🏽💪🏽",
   },
   {
     name: "Datuk Dr James Jeremiah",

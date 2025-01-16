@@ -12,6 +12,7 @@ import ContactUs from "./contact-us";
 import Footer from "./footer";
 import Pricing from "./pricing";
 import FAQ from "./faq";
+import ComparisonTable from "./comparison-table";
 
 export default function Home() {
   return (
@@ -20,8 +21,9 @@ export default function Home() {
       <Hero />
       <FurtherPoints />
       <Testimonials />
+      <ComparisonTable />
       <Pricing />
-      <OtherServices />
+      {/* <OtherServices /> */}
       {/* <ContactUs /> */}
       <FAQ />
       <IntroCall />

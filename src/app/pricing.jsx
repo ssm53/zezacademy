@@ -7,33 +7,40 @@ const Pricing = () => {
         {/* Title */}
         <h2 className="text-3xl md:text-5xl font-bold">Pricing</h2>
         <p className="mt-4 text-gray-400 text-lg">
-          Transparent pricing that aligns our success with yours. No hidden
-          fees, just clear and simple terms.
+          We don’t believe in ongoing retainers. Our approach is to build and
+          perfect the systems you need, train your staff to use them
+          effectively, so you dont need us anymore.
         </p>
 
         {/* Pricing Details */}
         <div className="mt-12 space-y-8">
           {/* Set-Up Fee */}
           <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
-            <h3 className="text-2xl font-semibold">Initial Set-Up Fee</h3>
+            <h3 className="text-2xl font-semibold">Pricing</h3>
             <p className="mt-4 text-gray-400">
-              Our set-up fee ranges between{" "}
-              <span className="text-teal-400">RM3000 - RM5000</span> depending
-              on the complexity of your system. We also offer{" "}
-              <span className="text-teal-400">installment plans</span> to make
-              it easier for you.
+              <span className="text-teal-400">USD1,000 - USD2,000</span>{" "}
+              depending on the complexity of your system.
+            </p>
+            <p className="mt-4 text-gray-400">
+              ** These rates are only available for the next{" "}
+              <span className="text-teal-400">3 clients</span>
+            </p>
+            <p className="mt-4 text-gray-400">
+              ** Flexible{" "}
+              <span className="text-teal-400">installment plans</span> are
+              available
             </p>
           </div>
 
           {/* Pay Per Lead */}
-          <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
+          {/* <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
             <h3 className="text-2xl font-semibold">Pay Per Lead</h3>
             <p className="mt-4 text-gray-400">
               With our pay-per-lead model, we only succeed when you do. This
               ensures our goals align perfectly as we benefit only if you
               benefit.
             </p>
-          </div>
+          </div> */}
         </div>
 
         {/* Call to Action */}

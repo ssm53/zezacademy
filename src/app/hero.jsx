@@ -44,14 +44,15 @@ const Hero = () => {
         Automate Your Business
       </span>
       <h1 className="text-3xl md:text-6xl font-bold mt-4 leading-snug">
-        We build automated AI sales systems for B2B founders
+        We build custom automation systems that grows your business while
+        freeing up your time
       </h1>
-      <h4 className="text-xl md:text-3xl font-bold mt-4 leading-snug">
+      {/* <h4 className="text-xl md:text-3xl font-bold mt-4 leading-snug">
         Get qualified leads automatically without any effort
-      </h4>
+      </h4> */}
       <p className="mt-4 text-base md:text-lg text-gray-400 max-w-md md:max-w-2xl">
         100% <span className="italic">satisfaction guarantee</span>, or we work
-        for free until you are satisfied
+        for free
       </p>
       <div className="mt-8 flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
         <button
@@ -60,12 +61,12 @@ const Hero = () => {
         >
           Chat On Whatsapp →
         </button>
-        <button
+        {/* <button
           className="bg-transparent border-2 border-white py-3 px-6 rounded text-white font-medium hover:bg-gray-700"
           onClick={() => handleScroll("other-services")}
         >
           View Other Services
-        </button>
+        </button> */}
       </div>
     </section>
   );

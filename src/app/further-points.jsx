@@ -78,26 +78,31 @@
 "use client";
 
 const FurtherPoints = () => {
+  // Smooth Scroll Handler
+  const handleScroll = (id) => {
+    const section = document.getElementById(id);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   return (
     <section
-      id="further-points"
+      id="our-automations"
       className="bg-black text-white py-16 px-6 md:px-16"
     >
       <div className="max-w-6xl mx-auto text-center">
         {/* Tagline */}
         <div className="flex justify-center">
           <span className="text-sm uppercase tracking-wider text-teal-400 bg-gray-800 px-4 py-1 rounded-full">
-            Let's be efficient
+            Work smarter, not harder
           </span>
         </div>
 
         {/* Title and Description */}
-        <h2 className="text-3xl md:text-5xl font-bold mt-4">
-          What do you get with our AI Sales System
-        </h2>
+        <h2 className="text-3xl md:text-5xl font-bold mt-4">Our Automations</h2>
         <p className="mt-4 text-gray-400 text-lg max-w-3xl mx-auto">
-          Why spend so much time sourcing leads? Automate that and spend your
-          time closing leads.
+          These solutions are fully automated, giving you more time to focus on
+          growth.
         </p>
       </div>
 
@@ -110,14 +115,36 @@ const FurtherPoints = () => {
               1
             </span>
             <h3 className="text-xl font-semibold">
-              Qualified Leads While You Sleep
+              Automated Sales Outreach & Lead Generation
             </h3>
           </div>
-          <p className="text-gray-400 mt-3">
-            Get leads that are not only interested, but also able to
-            pay...without any effort from your side. If not, we work for free
-            until you get results.
-          </p>
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>Guaranteed monthly meetings with qualified leads.</li>
+            <li>Your team just needs to take sales call, lots of them.</li>
+            <li>
+              Performs the work of 3 sales representatives (can send over 40,000
+              emails per year).
+            </li>
+            <li>
+              Sources and pre-qualifies leads to match your ideal client
+              profile.
+            </li>
+            <li>
+              Creates personalized, AI-powered email campaigns that convert.
+            </li>
+            <li>
+              Targets high-budget international clients without additional costs
+              to you.
+            </li>
+          </ul>
+          <div className="mt-6 text-center">
+            <button
+              onClick={() => handleScroll("comparison-table")}
+              className="bg-teal-400 text-black font-semibold py-2 px-4 rounded-lg hover:bg-teal-500 transition-all duration-200"
+            >
+              See More
+            </button>
+          </div>
         </div>
 
         {/* Point 2 */}
@@ -126,12 +153,21 @@ const FurtherPoints = () => {
             <span className="bg-teal-400 text-black font-bold text-sm w-8 h-8 flex items-center justify-center rounded-full">
               2
             </span>
-            <h3 className="text-xl font-semibold">Only Decision Makers</h3>
+            <h3 className="text-xl font-semibold">
+              Instant Whatsapp Lead Engagement
+            </h3>
           </div>
-          <p className="text-gray-400 mt-3">
-            We source emails of decision makers, and verify that they exists
-            before contacting them.
-          </p>
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>
+              Automatically sends a WhatsApp message to new leads as soon as
+              they're added to Google Sheets.
+            </li>
+            <li>
+              Engages with leads in a conversational, human-like manner to
+              answer questions about your product or service.
+            </li>
+            <li>Guides leads seamlessly toward booking a meeting with you.</li>
+          </ul>
         </div>
 
         {/* Point 3 */}
@@ -140,52 +176,97 @@ const FurtherPoints = () => {
             <span className="bg-teal-400 text-black font-bold text-sm w-8 h-8 flex items-center justify-center rounded-full">
               3
             </span>
-            <h3 className="text-xl font-semibold">Personalisation</h3>
+            <h3 className="text-xl font-semibold">
+              Automated Social Media Content Creation
+            </h3>
           </div>
-          <p className="text-gray-400 mt-3">
+          {/* <p className="text-gray-400 mt-3">
             We use AI to analyse the lead or company on Google/Linkedin and send
             them a personalised message
-          </p>
+          </p> */}
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>
+              Automatically plans, creates, and schedules posts for your social
+              media platforms.
+            </li>
+            <li>
+              Supports Facebook, Instagram, TikTok, LinkedIn, and YouTube.
+            </li>
+            <li>
+              Handles your social media management effortlessly, saving you time
+              and energy.
+            </li>
+          </ul>
         </div>
-        {/* Point 4 */}
+        {/* Point 5 */}
         <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
           <div className="flex items-center space-x-3">
             <span className="bg-teal-400 text-black font-bold text-sm w-8 h-8 flex items-center justify-center rounded-full">
               4
             </span>
             <h3 className="text-xl font-semibold">
-              Target International Countries
+              Stremlined Onboarding Automation
             </h3>
           </div>
-          <p className="text-gray-400 mt-3">
-            Target leads from other countries....with the same cost! Would you
-            prefer USD or MYR?
-          </p>
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>
+              Automates requirement gathering from clients and seamlessly
+              transitions data from the sales team to the product team.
+            </li>
+            <li>
+              Delivers a professional and organized experience, impressing your
+              clients from day one.
+            </li>
+            <li>
+              Tracks onboarding progress and sends timely updates to clients and
+              internal teams.
+            </li>
+          </ul>
         </div>
-        {/* Point 5 */}
+        {/* Point 4 */}
         <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
           <div className="flex items-center space-x-3">
             <span className="bg-teal-400 text-black font-bold text-sm w-8 h-8 flex items-center justify-center rounded-full">
               5
             </span>
-            <h3 className="text-xl font-semibold">No need for ads</h3>
+            <h3 className="text-xl font-semibold">
+              Automated Document & Proposal Generation
+            </h3>
           </div>
-          <p className="text-gray-400 mt-3">
-            No need to spend crazy amounts on ads. This is much cheaper and
-            sustainable.
-          </p>
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>
+              Automatically generates professional documents using your
+              templates from Zoom call recordings or form inputs.
+            </li>
+            <li>
+              Perfect for creating sales proposals, product specifications,
+              employee forms, and more.
+            </li>
+            <li>
+              Generates editable formats like PDFs or Google Docs for easy
+              customization.
+            </li>
+          </ul>
         </div>
+
         {/* Point 6 */}
         <div className="bg-gray-800 p-6 rounded-lg shadow-lg">
           <div className="flex items-center space-x-3">
             <span className="bg-teal-400 text-black font-bold text-sm w-8 h-8 flex items-center justify-center rounded-full">
               6
             </span>
-            <h3 className="text-xl font-semibold">Build once, use forever</h3>
+            <h3 className="text-xl font-semibold">Other automations</h3>
           </div>
-          <p className="text-gray-400 mt-3">
-            Unlike ads, you can use our system forever!
-          </p>
+          <ul className="text-gray-400 mt-3 list-disc list-inside space-y-2">
+            <li>
+              Streamline and automate any repetitive, time-consuming tasks in
+              your organization.
+            </li>
+            <li>
+              Let’s explore your unique automation needs during a consultation
+              call.
+            </li>
+          </ul>
         </div>
       </div>
     </section>
