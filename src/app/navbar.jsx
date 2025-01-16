@@ -620,13 +620,13 @@ const Navbar = () => {
     <nav className="bg-black text-white w-full flex justify-between items-center px-3 py-2 md:px-4 md:py-3 font-sans sticky top-0 z-50">
       {/* Logo and Branding */}
       <div className="flex items-center space-x-2">
-        <img
+        {/* <img
           src="/images/aaa-logo.jpg"
           alt="ZEZ Solutions Logo"
           className="w-6 h-6 md:w-8 md:h-8 object-contain" // Smaller logo for mobile
-        />
+        /> */}
         <span className="text-sm md:text-lg font-bold whitespace-nowrap">
-          ZEZ AI
+          CAPPY AUTOMATIONS
         </span>
       </div>
 
@@ -641,9 +641,14 @@ const Navbar = () => {
       <div className="flex items-center">
         <button
           className="bg-gradient-to-r from-teal-400 to-blue-600 py-1 px-2 md:py-1.5 md:px-4 rounded text-white text-xs md:text-sm font-medium"
-          onClick={() => window.open("https://wa.me/60123397028", "_blank")}
+          onClick={() =>
+            window.open(
+              "https://calendly.com/shaun-cappyautomations/30min",
+              "_blank"
+            )
+          }
         >
-          Chat →
+          Book Intro Call
         </button>
       </div>
     </nav>

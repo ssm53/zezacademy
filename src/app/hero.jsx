@@ -44,8 +44,8 @@ const Hero = () => {
         Automate Your Business
       </span>
       <h1 className="text-3xl md:text-6xl font-bold mt-4 leading-snug">
-        We build custom automation systems that grows your business while
-        freeing up your time
+        We build custom automation systems that grow your business while freeing
+        up your time
       </h1>
       {/* <h4 className="text-xl md:text-3xl font-bold mt-4 leading-snug">
         Get qualified leads automatically without any effort
@@ -57,9 +57,14 @@ const Hero = () => {
       <div className="mt-8 flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
         <button
           className="bg-gradient-to-r from-teal-400 to-blue-600 py-3 px-6 rounded text-white font-medium hover:bg-blue-600"
-          onClick={() => window.open("https://wa.me/60123397028", "_blank")}
+          onClick={() =>
+            window.open(
+              "https://calendly.com/shaun-cappyautomations/30min",
+              "_blank"
+            )
+          }
         >
-          Chat On Whatsapp →
+          Book Intro Call →
         </button>
         {/* <button
           className="bg-transparent border-2 border-white py-3 px-6 rounded text-white font-medium hover:bg-gray-700"

@@ -12,7 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "ZEZ AI",
+  title: "Cappy Automations",
   description: "Automate Your Business",
 };
 

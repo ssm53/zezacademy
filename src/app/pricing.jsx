@@ -50,9 +50,14 @@ const Pricing = () => {
           </p>
           <button
             className="bg-gradient-to-r from-teal-400 to-blue-600 py-3 px-6 rounded-full text-white text-lg font-medium shadow-md hover:shadow-lg transition mt-4"
-            onClick={() => window.open("https://wa.me/60123397028", "_blank")}
+            onClick={() =>
+              window.open(
+                "https://calendly.com/shaun-cappyautomations/30min",
+                "_blank"
+              )
+            }
           >
-            Chat On Whatsapp →
+            Book Intro Call →
           </button>
         </div>
       </div>
