@@ -619,15 +619,16 @@ const Navbar = () => {
   return (
     <nav className="bg-black text-white w-full flex justify-between items-center px-3 py-2 md:px-4 md:py-3 font-sans sticky top-0 z-50">
       {/* Logo and Branding */}
-      <div className="flex items-center space-x-2">
+      <div className="flex flex-col items-center space-x-2">
         {/* <img
           src="/images/aaa-logo.jpg"
           alt="ZEZ Solutions Logo"
           className="w-6 h-6 md:w-8 md:h-8 object-contain" // Smaller logo for mobile
         /> */}
-        <span className="text-sm md:text-lg font-bold whitespace-nowrap">
-          CAPPY AUTOMATIONS
-        </span>
+        <p className="text-sm md:text-lg font-bold whitespace-nowrap">CAPPY</p>
+        <p className="text-sm md:text-lg font-bold whitespace-nowrap">
+          AUTOMATIONS
+        </p>
       </div>
 
       {/* Announcement */}
