@@ -44,8 +44,8 @@ const Hero = () => {
         Automate Your Business
       </span>
       <h1 className="text-3xl md:text-6xl font-bold mt-4 leading-snug">
-        We build custom automation systems that grow your business while freeing
-        up your time
+        Custom AI Automation Systems Designed to Scale Your Business and Save
+        You Time
       </h1>
       {/* <h4 className="text-xl md:text-3xl font-bold mt-4 leading-snug">
         Get qualified leads automatically without any effort

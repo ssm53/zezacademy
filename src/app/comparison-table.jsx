@@ -21,7 +21,7 @@ const ComparisonTable = () => {
                 <th className="bg-gray-800 text-center py-4 px-2 rounded-tl-lg">
                   Options
                 </th>
-                <th className="bg-gray-800 text-center py-4 px-2">Zez AI</th>
+                <th className="bg-gray-800 text-center py-4 px-2">Cappy</th>
                 <th className="bg-gray-800 text-center py-4 px-2">
                   Hiring a Sales Rep
                 </th>

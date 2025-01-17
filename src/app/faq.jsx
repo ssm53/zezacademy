@@ -25,7 +25,7 @@ const FAQ = () => {
     },
     {
       question: "How do I get started",
-      answer: "Contact Us on Whatsapp",
+      answer: "Book a call with us.",
     },
   ];
 
