@@ -102,20 +102,13 @@
 import { useState } from "react";
 
 const testimonials = [
-  {
-    name: "Kajeen Krish",
-    position: "Founder",
-    company: "Wonder Spark Media",
-    review:
-      "Shaun knows his stuff. Got me actual leads that fit my criteria and I was able to close last month... best part, I did not have to do anything.",
-  },
-  {
-    name: "Dr Je",
-    position: "Founder",
-    company: "Klinik Menggatal",
-    review:
-      "5 stars to Shaun for assisting Klinik Menggatal in automating our sales and marketing efforts. Shaun has provided us with heaps of information on how to market our clinic. Our clinic position has now moved up to the second rank with more Google reviews and patients starting to increase. We are immensely delighted with Shaun's help and would highly recommend other clinics to use his service. 💯🔥👍🏻⭐️",
-  },
+  // {
+  //   name: "Kajeen Krish",
+  //   position: "Founder",
+  //   company: "Wonder Spark Media",
+  //   review:
+  //     "Shaun knows his stuff. Got me actual leads that fit my criteria and I was able to close last month... best part, I did not have to do anything.",
+  // },
   {
     name: "Dr Uma",
     position: "Founder",
@@ -124,12 +117,20 @@ const testimonials = [
       "Hi Shaun, firstly thank you for doing this for us. You have given us a very comprehensive platform to boost our business. The automated review system and website has improved our patient load and has helped patients to choose our clinic. You attended to our requests and questions very accurately. 💪🏽💪🏽💪🏽",
   },
   {
-    name: "Datuk Dr James Jeremiah",
+    name: "Dr Je",
     position: "Founder",
-    company: "Permai Polyclinics",
+    company: "Klinik Menggatal",
     review:
-      "With his software, Shaun improved our marketing efforts for ALL our clinics! 37 of them. Brilliant job and is on the ball from the start.",
+      "5 stars to Shaun for assisting Klinik Menggatal in automating our sales and marketing efforts. Shaun has provided us with heaps of information on how to market our clinic. Our clinic position has now moved up to the second rank with more Google reviews and patients starting to increase. We are immensely delighted with Shaun's help and would highly recommend other clinics to use his service. 💯🔥👍🏻⭐️",
   },
+
+  // {
+  //   name: "Datuk Dr James Jeremiah",
+  //   position: "Founder",
+  //   company: "Permai Polyclinics",
+  //   review:
+  //     "With his software, Shaun improved our marketing efforts for ALL our clinics! 37 of them. Brilliant job and is on the ball from the start.",
+  // },
   {
     name: "Dr Suresh",
     position: "Founder",
