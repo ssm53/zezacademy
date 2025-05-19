@@ -625,9 +625,9 @@ const Navbar = () => {
           alt="ZEZ Solutions Logo"
           className="w-6 h-6 md:w-8 md:h-8 object-contain" // Smaller logo for mobile
         /> */}
-        <p className="text-sm md:text-lg font-bold whitespace-nowrap">CAPPY</p>
+        <p className="text-sm md:text-lg font-bold whitespace-nowrap">ZEZ</p>
         <p className="text-sm md:text-lg font-bold whitespace-nowrap">
-          AUTOMATIONS
+          CONSULTING
         </p>
       </div>
 

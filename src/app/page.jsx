@@ -13,22 +13,24 @@ import Footer from "./footer";
 import Pricing from "./pricing";
 import FAQ from "./faq";
 import ComparisonTable from "./comparison-table";
+import SalesLetter from "./sales-letter";
 
 export default function Home() {
   return (
     <div>
       <Navbar />
       <Hero />
-      <FurtherPoints />
+      <SalesLetter/>
+      {/* <FurtherPoints /> */}
       <Testimonials />
-      <ComparisonTable />
-      <Pricing />
+      {/* <ComparisonTable /> */}
+      {/* <Pricing /> */}
       {/* <OtherServices /> */}
       {/* <ContactUs /> */}
       <FAQ />
-      <IntroCall />
+      {/* <IntroCall /> */}
 
-      <Footer />
+      {/* <Footer /> */}
 
       {/* Add more components here */}
     </div>

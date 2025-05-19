@@ -11,18 +11,18 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: "Are your systems really automated?",
+      question: "Do you really only focus on Australian Migration Law Firms",
       answer:
-        "Yes, we focus on automations so that you grow your business while freeing up your time. ",
+        "Yes, we've spent 3 months analysing the Aussie migration market and perfecting our product and service. ",
     },
     {
-      question: "How do you build these automations?",
-      answer: "We use custom code + a combination of various tools.",
+      question: "How do you help Autralian Migration Agencies?",
+      answer: "Paid ads + Web design + SEO + (our secret sauce - AI Automations specifically for Aussie Migration Agencies.)",
     },
-    {
-      question: "Is there a guarantee?",
-      answer: "Yes, or we work for you free.",
-    },
+    // {
+    //   question: "Is there a guarantee?",
+    //   answer: "Yes, if we dont deliver results, we work for free until we do",
+    // },
     {
       question: "How do I get started",
       answer: "Book a call with us.",

@@ -134,7 +134,7 @@ export default function RootLayout({ children }) {
         </noscript>
 
         {/* Chat Widget Code */}
-        <Script id="chat-widget" strategy="afterInteractive">
+        {/* <Script id="chat-widget" strategy="afterInteractive">
           {`
             (function(d, t) {
               var v = d.createElement(t), s = d.getElementsByTagName(t)[0];
@@ -155,7 +155,7 @@ export default function RootLayout({ children }) {
               s.parentNode.insertBefore(v, s);
             })(document, 'script');
           `}
-        </Script>
+        </Script> */}
       </body>
     </html>
   );
