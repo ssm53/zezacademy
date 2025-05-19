@@ -84,8 +84,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Cappy Automations",
-  description: "Automate Your Business",
+  title: "Zez Consulting",
+  description: "Growing Australian Migration Law Firms",
 };
 
 export default function RootLayout({ children }) {
