@@ -14,8 +14,30 @@ import Pricing from "./pricing";
 import FAQ from "./faq";
 import ComparisonTable from "./comparison-table";
 import SalesLetter from "./sales-letter";
+import { useEffect } from "react";
+import "@n8n/chat/style.css";
+import { createChat } from "@n8n/chat";
 
 export default function Home() {
+  useEffect(() => {
+    createChat({
+      webhookUrl:
+        "https://shaunmenezes.app.n8n.cloud/webhook/4567bedc-c233-40ad-b1c0-e6c024a3e905/chat",
+        initialMessages: [
+		'Hi, Im Deva! 👋',
+		'How can I help you migrate to Australia?'
+	],
+  i18n: {
+		en: {
+			title: 'Hi Aussie migration lawyer! 👋 I can do this chatbot for you for free',
+			subtitle: "Its an AI chatbot that chats like a human, captures leads, and books calls — all on autopilot",
+			footer: '',
+			getStarted: 'New Conversation',
+			inputPlaceholder: 'Type your question..',
+		},
+        
+    }});
+  }, []);
   return (
     <div>
       <Navbar />
@@ -36,3 +58,5 @@ export default function Home() {
     </div>
   );
 }
+
+

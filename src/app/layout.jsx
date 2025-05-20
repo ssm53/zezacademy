@@ -94,6 +94,11 @@ export default function RootLayout({ children }) {
       <head>
         {/* Link to your favicon */}
         <link rel="icon" href="/images/aaa-logo.jpg" type="image/png" />
+        {/* n8n Chatbot CSS */}
+  <link
+    href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css"
+    rel="stylesheet"
+  />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
@@ -132,8 +137,20 @@ export default function RootLayout({ children }) {
             src="https://www.facebook.com/tr?id=991458962828503&ev=PageView&noscript=1"
           />
         </noscript>
+        
+{/* Chat n8n Widget Code
+        <Script id="n8n-chat" type="module" strategy="afterInteractive">
+  {`
+    import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
 
-        {/* Chat Widget Code */}
+    createChat({
+      webhookUrl: 'https://shaunmenezes.app.n8n.cloud/webhook/4567bedc-c233-40ad-b1c0-e6c024a3e905/chat'
+    });
+  `}
+</Script> */}
+
+
+        {/* Chat Agentive Widget Code */}
         {/* <Script id="chat-widget" strategy="afterInteractive">
           {`
             (function(d, t) {
