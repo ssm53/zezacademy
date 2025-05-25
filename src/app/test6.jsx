@@ -46,11 +46,11 @@ const plans = [
     name: "90 DAY GROWTH PLAN",
     price: "$1,500 One-Time – 100% Money-Back Guarantee",
     features: [
+      "Skilled Migration Finder tool included",
       "Done-for-you lead generation via Facebook & Instagram ads",
       "High-converting ad creatives & copy tailored to your niche",
       "Custom landing page built for skilled visa conversion",
       "Fully managed campaign setup and optimization",
-      "Skilled Migration Finder tool included",
       "SEO-optimized blog content written for Google rankings",
     ],
     button: "CHOOSE 90 DAY GROWTH",
