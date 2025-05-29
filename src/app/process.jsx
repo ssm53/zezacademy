@@ -119,34 +119,31 @@ const Process = () => {
     <section className="bg-[#0f0f2d] text-white px-6 py-20 text-center">
       <div className="max-w-4xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-pink-400">
-          Our 3-Step System To Pack Your Calendar With Migration Consults
+          💼 Our 3-Step System to Get You More Clients — Without Hiring or Manual Work
         </h2>
         <p className="text-lg text-white mb-12">
-          No complicated funnels. Just a simple growth engine built to fill your calendar with qualified, skilled visa leads.
+          Took me months to piece everything together...
         </p>
+       
 
         <div className="space-y-10 text-lg text-white text-center max-w-3xl mx-auto leading-relaxed">
           <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 1: Done-For-You Ads That Work</h3>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 1: Ads That Actually Work</h3>
             <p>
-              We launch hyper-personalised Facebook & Instagram video ads that grab attention and get clicks. 
-              No boring image posts. No wasted budget.
+             We run hyper-personalised, occupation-targeted Facebook & Instagram video ads — shot and produced for you. There’s still a massive untapped opportunity in your industry. That window is closing.
             </p>
           </div>
 
           <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 2: Our AI Fills Your Pipeline</h3>
-            <p>
-              Our custom-built Skilled Migration Finder scans the web and LinkedIn for potential applicants, then sends them
-              highly personalised emails & messages — all automated.
-            </p>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 2: 189 & 190 AI Engine</h3>
+             <p>
+              Our proprietary system scans the web for eligible subclass 189 & 190 applicants, calculates their visa chances, then reaches out with personalised emails and LinkedIn messages — fully automated.
+        </p>
           </div>
 
           <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 3: You Wake Up To Booked Consults</h3>
-            <p>
-              Your calendar gets filled with qualified leads. No chasing. No cold calling. Just warm bookings coming in daily.
-            </p>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 3: Your Calendar Fills Up</h3>
+            <p>No more chasing. No more waiting on referrals. Just warm, qualified consults booked for you — or your money back.            </p>
           </div>
         </div>
       </div>
@@ -155,3 +152,48 @@ const Process = () => {
 };
 
 export default Process;
+
+// // Process.jsx
+// "use client";
+
+// const Process = () => {
+//   return (
+//     <section className="bg-[#050a30] text-white px-6 py-20 text-center">
+//       <div className="max-w-4xl mx-auto">
+//         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#7ec8e3]">
+//           Our 3-Step System That Gets You More Clients
+//         </h2>
+//         <p className="text-lg text-white mb-12">
+//           Again, without more hires or manual work.
+//         </p>
+
+//         <div className="space-y-10 text-lg text-white text-center max-w-3xl mx-auto leading-relaxed">
+//           <div>
+//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 1: Done-For-You Ads That Work</h3>
+//             <p>
+//               We only run hyper-personalised <strong>occupation-based</strong> Facebook & Instagram ads. We do everything, including video shooting. 
+//               There's still a huge arbritrage to run ads in your industry. It soon wont be.
+//             </p>
+//           </div>
+
+//           <div>
+//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 2: '189+190 AI'</h3>
+//             <p>
+//               Our own custom-built system that scans the web for potential subclass 189 & 190 candidates, calculates eligibility then sends them
+//               highly personalised emails & LinkedIn messages — all on auto-pilot.
+//             </p>
+//           </div>
+
+//           <div>
+//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 3: Get more Booked Consults</h3>
+//             <p>
+//               No nore chasing. No more reliance on word of mouth. Just warm bookings coming in daily, or your money back.
+//             </p>
+//           </div>
+//         </div>
+//       </div>
+//     </section>
+//   );
+// };
+
+// export default Process;

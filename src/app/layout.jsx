@@ -100,9 +100,10 @@ export default function RootLayout({ children }) {
     rel="stylesheet"
   />
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+     <body
+  className={`${geistSans.variable} ${geistMono.variable} antialiased bg-[#050a30] text-white`}
+>
+
         <main>{children}</main>
 
         {/* Facebook Pixel Code */}

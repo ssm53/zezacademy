@@ -1,10 +1,10 @@
 "use client"
-import StickyBanner from "../test1";
-import Navbar from "../test2";
-import Hero from "../test3";
-import Process from "../test4";
-import ReviewsTest from "../test5";
-import PricingPlans from "../test6";
+import StickyBanner from "../sticky-banner";
+import Navbar from "../navbar-zez";
+import Hero from "../hero-zez";
+import Process from "../process";
+import ReviewsTest from "../review-test";
+import PricingPlans from "../pricing-plans";
 
 export default function Home() {
   return (
