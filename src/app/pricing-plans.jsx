@@ -144,7 +144,7 @@ const plans = [
     features: [
       "FB & Insta Ads done-for-you",
       "Google Ads done-for-you",
-      "Subclass 189 & 190 AI Linkedin Outreach (NEW)",
+      "Skilled Worker Finder",
       "Ads design & video editing",
       "Ads Copywriting",
       "We build your sales-page",
