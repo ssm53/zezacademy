@@ -5,9 +5,13 @@ const reviews = [
     name: "Kajen Krish, Irregular Effect",
     text: "Shaun was very smart in developing our marketing strategies... had a return of x40! super specific... and works cause its very tailored. very happy working with shaun, and would highly recommend",
   },
-  {
-    name: "Jagnesh, Jagnesh J Legal Chambers",
-    text: "I got more clients. Previosuly, I relied on word of mouth or going to courts. cheers shaun!",
+  // {
+  //   name: "Jagnesh, Jagnesh J Legal Chambers",
+  //   text: "I got more clients. Previosuly, I relied on word of mouth or going to courts. cheers shaun!",
+  // },
+   {
+    name: "Dr Suresh, Klinik Keluarga Desa",
+    text: "Shaun made our clinic more known publicly and attracted more patients. 100% would recommend it to other traditional business owners.",
   },
   {
     name: "Dr Uma, Poliklinik Utama PD",
@@ -18,8 +22,8 @@ const reviews = [
     text: "5 stars to Shaun for assisting Klinik Menggatal in automating our sales and marketing efforts. Shaun has provided us with heaps of information on how to market our clinic. Our clinic position has now moved up to the second rank with more Google reviews and patients starting to increase. We are immensely delighted with Shaun's help and would highly recommend other clinics to use his service. 💯🔥👍🏻⭐️",
   },
   {
-    name: "Dr Suresh, Klinik Keluarga Desa",
-    text: "Shaun made our clinic more known and attracted more patients. 100% would recommend it to other founders.",
+    name: "Dr Ramesh, Klinik Keluarga Desa",
+    text: "We purely relied on word of mouth, like all other doctors do. Wasn't aware that there were other methods of getting more patients. ",
   },
   {
     name: "Dr Aillil",
@@ -31,9 +35,9 @@ const ReviewsTest = () => {
   return (
     <section className="bg-[#0f0f2d] text-white py-20 px-6">
       <div className="max-w-6xl mx-auto text-center">
-        <h2 className="text-4xl font-bold text-pink-500 mb-4">What Clients Are Saying</h2>
+        <h2 className="text-4xl font-bold text-pink-500 mb-4">Our Previous Clients</h2>
         <p className="text-lg text-white mb-12">
-            In 2023–2024, we specialised in growing private medical clinics — now we’re doing the same for migration firms.
+            We grew private medical clinics — now we’re doing the same for Australian migration firms.
         </p>
 
         <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
