@@ -53,12 +53,13 @@ const Hero = () => {
           </div> */}
           <div className="w-full h-[250px] md:h-[350px] rounded-xl overflow-hidden">
   <iframe
-    src="https://www.loom.com/embed/c7852359f2b24ac8a0e2408a19e14fab?sid=9c49bf04-9b20-462a-abfb-7f81efb01950"
+    src="https://www.loom.com/embed/4659f669fd584a2bbec1288e98983427?sid=25da5b0b-284a-45aa-92fd-e35c868a8473"
     frameBorder="0"
     allowFullScreen
     className="w-full h-full"
   />
 </div>
+
 
         </div>
       </div>
