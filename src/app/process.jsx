@@ -112,83 +112,38 @@
 
 // export default Process;
 
-"use client";
-
-const Process = () => {
-  return (
-    <section className="bg-[#0f0f2d] text-white px-6 py-20 text-center">
-      <div className="max-w-4xl mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-pink-400">
-          💼 Our 3-Step System to Get You More Clients — Without Hiring or Manual Work
-        </h2>
-        <p className="text-lg text-white mb-12">
-          Took me months to piece everything together...
-        </p>
-       
-
-        <div className="space-y-10 text-lg text-white text-center max-w-3xl mx-auto leading-relaxed">
-          <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 1: Ads That Actually Work</h3>
-            <p>
-             We run hyper-personalised, occupation-targeted Facebook & Instagram video ads — shot and produced for you. There’s still a massive untapped opportunity in your industry. That window is closing.
-            </p>
-          </div>
-
-          <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 2: 189 & 190 AI Engine</h3>
-             <p>
-              Our proprietary system scans the web for eligible subclass 189 & 190 applicants, calculates their visa chances, then reaches out with personalised emails and LinkedIn messages — fully automated.
-        </p>
-          </div>
-
-          <div>
-            <h3 className="text-pink-400 font-bold text-xl mb-2">Step 3: Your Calendar Fills Up</h3>
-            <p>No more chasing. No more waiting on referrals. Just warm, qualified consults booked for you — or your money back.            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  );
-};
-
-export default Process;
-
-// // Process.jsx
 // "use client";
 
 // const Process = () => {
 //   return (
-//     <section className="bg-[#050a30] text-white px-6 py-20 text-center">
+//     <section className="bg-[#0f0f2d] text-white px-6 py-20 text-center">
 //       <div className="max-w-4xl mx-auto">
-//         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-[#7ec8e3]">
-//           Our 3-Step System That Gets You More Clients
+//         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-pink-400">
+//           💼 Our 3-Step System to Get You More Clients — Without Hiring or Manual Work
 //         </h2>
 //         <p className="text-lg text-white mb-12">
-//           Again, without more hires or manual work.
+//           Took me months to piece everything together...
 //         </p>
+       
 
 //         <div className="space-y-10 text-lg text-white text-center max-w-3xl mx-auto leading-relaxed">
 //           <div>
-//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 1: Done-For-You Ads That Work</h3>
+//             <h3 className="text-pink-400 font-bold text-xl mb-2">Step 1: Ads That Actually Work</h3>
 //             <p>
-//               We only run hyper-personalised <strong>occupation-based</strong> Facebook & Instagram ads. We do everything, including video shooting. 
-//               There's still a huge arbritrage to run ads in your industry. It soon wont be.
+//              We run hyper-personalised, occupation-targeted Facebook & Instagram video ads — shot and produced for you. There’s still a massive untapped opportunity in your industry. That window is closing.
 //             </p>
 //           </div>
 
 //           <div>
-//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 2: '189+190 AI'</h3>
-//             <p>
-//               Our own custom-built system that scans the web for potential subclass 189 & 190 candidates, calculates eligibility then sends them
-//               highly personalised emails & LinkedIn messages — all on auto-pilot.
-//             </p>
+//             <h3 className="text-pink-400 font-bold text-xl mb-2">Step 2: 189 & 190 AI Engine</h3>
+//              <p>
+//               Our proprietary system scans the web for eligible subclass 189 & 190 applicants, calculates their visa chances, then reaches out with personalised emails and LinkedIn messages — fully automated.
+//         </p>
 //           </div>
 
 //           <div>
-//             <h3 className="text-[#7ec8e3] font-bold text-xl mb-2">Step 3: Get more Booked Consults</h3>
-//             <p>
-//               No nore chasing. No more reliance on word of mouth. Just warm bookings coming in daily, or your money back.
-//             </p>
+//             <h3 className="text-pink-400 font-bold text-xl mb-2">Step 3: Your Calendar Fills Up</h3>
+//             <p>No more chasing. No more waiting on referrals. Just warm, qualified consults booked for you — or your money back.            </p>
 //           </div>
 //         </div>
 //       </div>
@@ -197,3 +152,52 @@ export default Process;
 // };
 
 // export default Process;
+
+"use client";
+
+const Process = () => {
+  return (
+    <section className="bg-[#0f0f2d] text-white px-6 py-20 text-center">
+      <div className="max-w-4xl mx-auto">
+        <h2 className="text-3xl md:text-4xl font-bold mb-6 text-pink-500">
+          Our 3-step client acquisiton system
+        </h2>
+        <p className="text-base md:text-lg mb-12 text-white opacity-80">
+          
+        </p>
+
+        <div className="space-y-12 text-left text-white max-w-3xl mx-auto leading-relaxed">
+          <div>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">
+              Step 1: Ads That Actually Work
+            </h3>
+            <p>
+              We run hyper-personalised & targeted Facebook & Instagram video ads — shot and produced for you. There’s still a massive untapped opportunity for ad space in your industry.
+            </p>
+          </div>
+            <div>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">
+              Step 2: Get You Higher Up On Google
+            </h3>
+            <p>
+              When someone types "migrate to Australia" on Google, we'll get you on the first page. Nobody scrolls to the second page of Google.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-pink-400 font-bold text-xl mb-2">
+              Step 3: Skilled Worker Finder
+            </h3>
+            <p>
+              Our proprietary system scans the web for eligible subclass 189 & 190 applicants, calculates their visa chances, then reaches out with personalised emails and LinkedIn messages — fully automated.
+            </p>
+          </div>
+
+        
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Process;

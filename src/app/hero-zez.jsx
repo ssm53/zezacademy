@@ -20,7 +20,7 @@ const Hero = () => {
       {/* <p className="text-pink-400 text-xl font-bold mb-4">
        If we don't deliver, <strong>100% Money-Back Guarantee</strong> 
       </p> */}
-       <a href="#book" className=" mt-4">
+       <a href="https://calendly.com/shaunshanil95/30min" target="_blank" className=" mt-4">
         <button className="bg-pink-500 px-6 py-3 rounded-lg text-lg font-semibold hover:opacity-90 transition">
           Book a call
         </button>

@@ -38,7 +38,7 @@ export default function Home() {
       <StickyBanner />
       <Navbar />
       <Hero />
-      {/* <Process/> */}
+      <Process/>
       <PricingPlans/>
       <ReviewsTest/>
       <Footer/>
