@@ -36,8 +36,11 @@ const ReviewsTest = () => {
     <section className="bg-[#0f0f2d] text-white py-20 px-6">
       <div className="max-w-6xl mx-auto text-center">
         <h2 className="text-4xl font-bold text-pink-500 mb-4">Our Previous Clients</h2>
-        <p className="text-lg text-white mb-12">
+        {/* <p className="text-lg text-white mb-12">
             We grew private medical clinics — now we’re doing the same for Australian migration firms.
+        </p> */}
+          <p className="text-lg text-white mb-12">
+            We grew private medical clinics — now we’re doing the same for B2B firms.
         </p>
 
         <div className="grid gap-8 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
